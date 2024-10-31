@@ -1,0 +1,23 @@
+export enum ChickenPeckingOrder {
+  X = 'X',
+  SSSp = 'SSS+',
+  SSS = 'SSS',
+  SSp = 'SS+',
+  SS = 'SS',
+  Sp = 'S+',
+  S = 'S',
+  Ap = 'A+',
+  A = 'A',
+  Bp = 'B+',
+  B = 'B',
+  Cp = 'C+',
+  C = 'C',
+  Dp = 'D+',
+  D = 'D',
+  Ep = 'E+',
+  E = 'E',
+  Fp = 'F+',
+  F = 'F',
+  // There's no CHICK pecking order on chickens, but backward compatibility for old races
+  CHICK = 'CHICK',
+}

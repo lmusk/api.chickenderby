@@ -1,0 +1,18 @@
+export enum ChickenStripes {
+  StripedBaldChicken = 'Striped Bald Chicken',
+  StripedCherryDusk = 'Striped Cherry Dusk',
+  StripedEggshell = 'Striped Eggshell',
+  StripedEnglishMustard = 'Striped English Mustard',
+  StripedIstalblue = 'Striped Istalblue',
+  StripedJokersJade = 'Striped Joker\'s Jade',
+  StripedManicMint = 'Striped Manic Mint',
+  StripedMerahRed = 'Striped Merah Red',
+  StripedOrangeWill = 'Striped Orange Will',
+  StripedPurpleWine = 'Striped Purple Wine',
+  StripedRose = 'Striped Rose',
+  StripedRoyalViolet = 'Striped Royal Violet',
+  StripedSapphire = 'Striped Sapphire',
+  StripedScreaminGreen = 'Striped Screamin Green',
+  StripedShockingPink = 'Striped Shocking Pink',
+  StripedWildMoss = 'Striped Wild Moss',
+}

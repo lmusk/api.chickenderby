@@ -1,0 +1,15 @@
+node_modules
+dist
+package-lock.json
+.env
+.env.backup
+
+server/serverGit.json
+server/raceJobsGit.json
+server/marketplaceJobsGit.json
+server/scripts/chickensPerformance3.json
+server/scripts/userWalletId_publicAddress.json
+server/sequelize/baseData/crun-staging.csv
+server/sequelize/baseData/crun-production.csv
+server/fusionJobsGit.json
+server/coinPresaleJobsGit.json
