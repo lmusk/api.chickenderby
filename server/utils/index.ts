@@ -5,6 +5,7 @@ import { countries } from 'countries-list';
 
 import config from '../config';
 import { ValueWeightPair } from '../types/shared/valueWeight';
+import e from 'cors';
 
 export const corsHandler = cors({
   origin: config.corsWhiteList,
@@ -26,12 +27,14 @@ export const corsHandler = cors({
   ],
 });
 
-export const log = bunyan.createLogger({
-  name: 'CD',
-  serializers: {
-    err: bunyan.stdSerializers.err,
-  },
-});
+// export const log = bunyan.createLogger({
+//   name: 'CD',
+//   serializers: {
+//     err: bunyan.stdSerializers.err,
+//   },
+// });
+
+export const log = console;
 
 export const truncateToDecimals = (num: number, dec = 2) => {
   const calcDec = 10 ** dec;

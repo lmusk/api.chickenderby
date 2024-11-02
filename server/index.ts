@@ -23,7 +23,7 @@ app.use(corsHandler);
 
 // routes
 initRoutes(app);
-
+log.info('Routes Initialized');
 // Run server
 const port = config.PORT;
 app.listen(port, async () => {

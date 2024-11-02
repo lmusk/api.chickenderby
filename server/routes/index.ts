@@ -30,7 +30,6 @@ const routePaths = fileList
 export const initRoutes = async (app: express.Application) => {
   routePaths.forEach((routePath) => {
     let route = require(routePath);
-
     // check if a route exports multiple things, and
     // not a single route function it will export an object
     if (typeof route !== 'function' && route.router) {
