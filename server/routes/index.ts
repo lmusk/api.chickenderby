@@ -35,7 +35,7 @@ export const initRoutes = async (app: express.Application) => {
     if (typeof route !== 'function' && route.router) {
       route = route.router;
     }
-
+    console.log(`Loading route: [${routePath}]`);
     app.use('/api/', route);
   });
 };
